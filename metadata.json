@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "An AI-powered student study assistant featuring subject tutoring chat, interactive quiz generation, lecture notes summarization, and daily study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
